@@ -1,13 +1,13 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "A fast file explorer with real tabs, 100,000-file folders and instant search. Formerly Trove.",
     "homepage": "https://zettabyteincorp.com/velkrys",
     "license": "MIT",
     "notes": "Velkrys needs Microsoft Edge WebView2, which Windows 10 and 11 already have.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joyahmed/velkrys/releases/download/v0.1.4/Velkrys_0.1.4_x64-setup.exe#/dl.7z",
-            "hash": "a0081f4336ee981565b1b5d8851304ef5093882e4ea8b3cb2f7c1cbf5fdcb5d9"
+            "url": "https://github.com/joyahmed/velkrys/releases/download/v0.1.5/Velkrys_0.1.5_x64-setup.exe#/dl.7z",
+            "hash": "ecc4cb2daf120bb2ebc6dc438d1cdb1f9671dfbbaa4c0612236c63847c4b341a"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
